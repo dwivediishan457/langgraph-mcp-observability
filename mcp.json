@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "personal-assistant": {
+      "command": "python",
+      "args": [
+        "my_server.py"
+      ]
+    }
+  }
+}
